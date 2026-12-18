@@ -1,0 +1,10 @@
+*.blend*
+*.mov
+*.wav
+*.zip
+*.mkv
+*.mp4
+*.vdb
+__pycache__/
+renders/
+.env*

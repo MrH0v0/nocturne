@@ -1,0 +1,261 @@
+{
+  "version": 8,
+  "fps": 24,
+  "total": 1056,
+  "width": 2880,
+  "height": 1296,
+  "bit_depth": 16,
+  "shutter": 0.306,
+  "cycles_bounces": 10,
+  "blender": "5.3.0",
+  "edit_scene": "Nocturne_Reprise.blend",
+  "mix": "sound/Nocturne_Reprise.wav",
+  "picture_cuts": [
+    217,
+    301,
+    541,
+    605,
+    821,
+    853
+  ],
+  "ranges": [
+    {
+      "first": 1,
+      "last": 56,
+      "scene": "Nocturne_Final.blend",
+      "samples": 128,
+      "minimum": 18,
+      "threshold": 0.012,
+      "step": 0.94,
+      "volume": 2
+    },
+    {
+      "first": 57,
+      "last": 216,
+      "scene": "Nocturne_Cinema.blend",
+      "samples": 156,
+      "minimum": 21,
+      "threshold": 0.0105,
+      "step": 0.846,
+      "volume": 2
+    },
+    {
+      "first": 217,
+      "last": 300,
+      "scene": "Nocturne_Echo.blend",
+      "samples": 214,
+      "minimum": 34,
+      "threshold": 0.0078,
+      "step": 0.79,
+      "volume": 2
+    },
+    {
+      "first": 301,
+      "last": 444,
+      "scene": "Nocturne_Final.blend",
+      "samples": 128,
+      "minimum": 18,
+      "threshold": 0.012,
+      "step": 0.94,
+      "volume": 2
+    },
+    {
+      "first": 445,
+      "last": 540,
+      "scene": "Nocturne_Reel.blend",
+      "samples": 176,
+      "minimum": 24,
+      "threshold": 0.0095,
+      "step": 0.82,
+      "volume": 2
+    },
+    {
+      "first": 541,
+      "last": 604,
+      "scene": "Nocturne_Mirror.blend",
+      "samples": 192,
+      "minimum": 27,
+      "threshold": 0.0087,
+      "step": 0.8,
+      "volume": 2
+    },
+    {
+      "first": 605,
+      "last": 684,
+      "scene": "Nocturne_Online.blend",
+      "samples": 152,
+      "minimum": 20,
+      "threshold": 0.0105,
+      "step": 0.9,
+      "volume": 2
+    },
+    {
+      "first": 685,
+      "last": 779,
+      "scene": "Nocturne_Final.blend",
+      "samples": 120,
+      "minimum": 16,
+      "threshold": 0.0125,
+      "step": 0.94,
+      "volume": 2
+    },
+    {
+      "first": 780,
+      "last": 820,
+      "scene": "Nocturne.blend",
+      "samples": 112,
+      "minimum": 16,
+      "threshold": 0.013,
+      "step": 0.94,
+      "volume": 2
+    },
+    {
+      "first": 821,
+      "last": 852,
+      "scene": "Nocturne_Mirror.blend",
+      "samples": 192,
+      "minimum": 27,
+      "threshold": 0.0087,
+      "step": 0.8,
+      "volume": 2
+    },
+    {
+      "first": 853,
+      "last": 887,
+      "scene": "Nocturne.blend",
+      "samples": 112,
+      "minimum": 16,
+      "threshold": 0.013,
+      "step": 0.94,
+      "volume": 2
+    },
+    {
+      "first": 888,
+      "last": 1056,
+      "scene": "Nocturne_Reprise.blend",
+      "samples": 128,
+      "minimum": 18,
+      "threshold": 0.0119,
+      "step": 0.928,
+      "volume": 2
+    }
+  ],
+  "replacements": [
+    [
+      1,
+      56
+    ],
+    [
+      57,
+      216
+    ],
+    [
+      217,
+      300
+    ],
+    [
+      301,
+      444
+    ],
+    [
+      445,
+      540
+    ],
+    [
+      541,
+      604
+    ],
+    [
+      605,
+      684
+    ],
+    [
+      685,
+      779
+    ],
+    [
+      821,
+      852
+    ],
+    [
+      873,
+      873
+    ],
+    [
+      885,
+      885
+    ],
+    [
+      888,
+      1056
+    ]
+  ],
+  "cues": [
+    {
+      "shot": 1,
+      "name": "Ledger",
+      "first": 1,
+      "last": 84
+    },
+    {
+      "shot": 2,
+      "name": "One left",
+      "first": 85,
+      "last": 216
+    },
+    {
+      "shot": 3,
+      "name": "Under glass",
+      "first": 217,
+      "last": 300
+    },
+    {
+      "shot": 4,
+      "name": "The shadow",
+      "first": 301,
+      "last": 420
+    },
+    {
+      "shot": 5,
+      "name": "Recognition",
+      "first": 421,
+      "last": 540
+    },
+    {
+      "shot": 6,
+      "name": "The reflection",
+      "first": 541,
+      "last": 604
+    },
+    {
+      "shot": 7,
+      "name": "In the skin",
+      "first": 605,
+      "last": 684
+    },
+    {
+      "shot": 8,
+      "name": "The vow",
+      "first": 685,
+      "last": 744
+    },
+    {
+      "shot": 9,
+      "name": "Crown of hands",
+      "first": 745,
+      "last": 820
+    },
+    {
+      "shot": 10,
+      "name": "The last blink",
+      "first": 821,
+      "last": 852
+    },
+    {
+      "shot": 11,
+      "name": "Cloudbreak",
+      "first": 853,
+      "last": 1056
+    }
+  ]
+}
